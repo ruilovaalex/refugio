@@ -1,0 +1,7 @@
+import{_n as e,a,l,lt as r,rt as i,st as t,un as o}from"./three.core-d1Xl6B1l.js";function s(a,i){let t=document.createElement(`canvas`);t.width=t.height=a,i(t.getContext(`2d`),a);let s=new l(t);return s.magFilter=r,s.minFilter=r,s.generateMipmaps=!1,s.colorSpace=e,s.wrapS=s.wrapT=o,s}function c(e,a=.14,l=32,r=1){let i=e||1,t=()=>(i=i*16807%0x7fffffff)/0x7fffffff,o=s(l,(l,r)=>{let i=e>>16&255,o=e>>8&255,s=e&255;for(let e=0;e<r;e++)for(let c=0;c<r;c++){let r=1+(t()-.5)*2*a;l.fillStyle=`rgb(${i*r},${o*r},${s*r})`,l.fillRect(c,e,1,1)}});return o.repeat.set(r,r),o}var n={value:1};function u(e={}){let a=new t({flatShading:!0,...e});return a.onBeforeCompile=e=>{e.uniforms.temblor=n,e.vertexShader=`uniform float temblor;
+`+e.vertexShader,e.vertexShader=e.vertexShader.replace(`#include <project_vertex>`,`#include <project_vertex>
+       vec2 rejilla = vec2(320.0, 240.0);
+       if (temblor > 0.5) gl_Position.xy = floor(gl_Position.xy / gl_Position.w * rejilla + 0.5) / rejilla * gl_Position.w;`),e.fragmentShader=e.fragmentShader.replace(`#include <dithering_fragment>`,`#include <dithering_fragment>
+       vec2 px = mod(floor(gl_FragCoord.xy), 2.0);
+       float punto = (px.x * 2.0 + px.y * 3.0 - px.x * px.y * 4.0) / 4.0 - 0.375;
+       gl_FragColor.rgb = floor(gl_FragColor.rgb * 31.0 + 0.5 + punto) / 31.0;`)},a}function d(e,l,r,t){let o=typeof t==`number`?u({map:c(t)}):t;return new i(new a(e,l,r),o)}export{s as a,n as i,c as n,u as r,d as t};

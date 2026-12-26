@@ -1,0 +1,1 @@
+export{t as ANTENA,n as default}from"./transmision-C7Knp5kY.js";

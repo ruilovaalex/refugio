@@ -1,1 +1,0 @@
-export{t as ANTENA,n as default}from"./transmision-DDQ67JAZ.js";

@@ -1,0 +1,1 @@
+import{t}from"./sesion-CqcpEClc.js";var e=e=>({get id(){return e.modo===`online`?t.id:``},get esAnfitrion(){return e.anfitrion}});export{e as default};

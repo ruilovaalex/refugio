@@ -1,0 +1,1 @@
+function e(e){let t=e.sistemas.sedes?.regreso?.()??(e.sistemas.viaje?.visto?.(`ribalta`)?e.sistemas.viaje.paradas.ribalta:null);return t?{x:t.x,z:t.z}:{x:0,z:88}}export{e as t};

@@ -1,0 +1,1 @@
+export{t as RECETAS}from"./recetas-8vZdk2un.js";

@@ -1,0 +1,1 @@
+var e={id:``};export{e as t};

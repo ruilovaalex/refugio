@@ -1,0 +1,1 @@
+var e=[`el norte`,`el noreste`,`el este`,`el sureste`,`el sur`,`el suroeste`,`el oeste`,`el noroeste`],t=(t,n)=>e[(Math.round(Math.atan2(t,-n)/(Math.PI/4))+8)%8];export{t};

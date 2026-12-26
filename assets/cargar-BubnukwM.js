@@ -1,1 +1,0 @@
-export{t as default,n as esPesado}from"./cargar-B3Y5Eu2i.js";

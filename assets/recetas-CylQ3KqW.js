@@ -1,0 +1,1 @@
+export{t as RECETAS}from"./recetas-CXI7NG9F.js";

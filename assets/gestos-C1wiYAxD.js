@@ -1,1 +1,0 @@
-export{n as default,t as flexionar}from"./gestos-LEkNCfj8.js";

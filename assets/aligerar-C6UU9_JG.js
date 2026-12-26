@@ -1,0 +1,1 @@
+import{rt as e,z as t}from"./three.core-d1Xl6B1l.js";import{i}from"./modelo-CTxqg0FI.js";function r(r){let n=[];r.traverse(t=>{t.children.filter(t=>t instanceof e&&!t.children.length).length>1&&n.push(t)});for(let r of n){let n=new t;n.add(...r.children.filter(t=>t instanceof e&&!t.children.length&&!Array.isArray(t.material))),r.add(...i(n))}}export{r as t};

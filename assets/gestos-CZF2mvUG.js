@@ -1,0 +1,1 @@
+export{n as default,t as flexionar}from"./gestos-pG55ya_V.js";

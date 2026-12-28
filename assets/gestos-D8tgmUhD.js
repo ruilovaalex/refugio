@@ -1,0 +1,1 @@
+export{n as default,t as flexionar}from"./gestos-DA1Dvp67.js";

@@ -1,0 +1,1 @@
+export{n as default,t as flexionar}from"./gestos-BrlT_tNn.js";

@@ -1,1 +1,0 @@
-export{t as VIDA_JEFE,n as VIDA_TOSTADO,r as default}from"./bandidos-Cmpaw8Eb.js";

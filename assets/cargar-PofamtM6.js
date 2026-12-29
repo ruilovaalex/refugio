@@ -1,0 +1,1 @@
+export{t as default,n as esPesado}from"./cargar-CfKvVeve.js";

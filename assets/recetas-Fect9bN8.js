@@ -1,0 +1,1 @@
+export{t as RECETAS}from"./recetas-CaSJ_9tb.js";

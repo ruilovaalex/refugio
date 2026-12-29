@@ -1,0 +1,1 @@
+export{t as RAPIDO,n as default}from"./salto-CUmNOb9m.js";

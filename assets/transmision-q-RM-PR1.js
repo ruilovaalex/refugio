@@ -1,1 +1,0 @@
-export{t as ANTENA,n as default}from"./transmision-Ck4abJig.js";

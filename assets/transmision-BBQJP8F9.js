@@ -1,0 +1,1 @@
+export{t as ANTENA,n as default}from"./transmision-DluUBaJN.js";
